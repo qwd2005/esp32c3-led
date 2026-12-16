@@ -1,0 +1,24 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\Espressif\tools\python\v5.5.5\venv\Scripts\python.exe -DESP_PLATFORM=1 -DCCACHE_ENABLE=1 F:\esp_obj\esp32c3-led
+CMake Error:
+  Running
+
+   'C:/Espressif/tools/ninja/1.12.1/ninja.exe' '-C' 'F:/esp_obj/esp32c3-led/build' '-t' 'recompact'
+
+  failed with:
+
+   ninja: error: failed recompaction: Permission denied
+
+
+
+CMake Error:
+  Running
+
+   'C:/Espressif/tools/ninja/1.12.1/ninja.exe' '-C' 'F:/esp_obj/esp32c3-led/build' '-t' 'restat' 'build.ninja'
+
+  failed with:
+
+   ninja: error: failed recompaction: Permission denied
+
+
+
+CMake Generate step failed.  Build files cannot be regenerated correctly.

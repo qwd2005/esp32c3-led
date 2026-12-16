@@ -1,0 +1,2 @@
+source F:/esp_obj/esp32c3-led/build/bootloader/gdbinit/symbols
+source F:/esp_obj/esp32c3-led/build/bootloader/gdbinit/connect
